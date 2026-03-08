@@ -1,0 +1,17 @@
+textilia-site/
+  app/
+    page.tsx
+    layout.tsx
+    globals.css
+  public/
+    IMG_1648.jpg
+    IMG_20181215_123911.jpg
+    IMG_20191025_175121.jpg
+    IMG-20171106-WA0033.jpg
+    T1666.ithmb.jpg
+    T9295.ithmb.jpg
+  package.json
+  next.config.js
+  tsconfig.json
+  postcss.config.js
+  tailwind.config.js
